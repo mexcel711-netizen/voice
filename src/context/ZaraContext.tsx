@@ -84,7 +84,7 @@ const DEFAULT_SETTINGS: AssistantSettings = {
 const DEFAULT_PERSONA: PersonaProfile = {
   id: 'persona-default',
   owner_id: LOCAL_OWNER_ID,
-  assistant_name: 'Zara',
+  assistant_name: 'Zoya',
   owner_nickname: 'Boss',
   formality: 'casual',
   playfulness: 70,
@@ -109,7 +109,7 @@ const DEFAULT_VOICES: VoiceProfile[] = [
     id: 'voice-sovereign',
     owner_id: LOCAL_OWNER_ID,
     code: 'sovereign',
-    display_name: 'Zara Sovereign',
+    display_name: 'Zoya Sovereign',
     description: 'Premium, soothing Urdu companion voice with natural conversational warmth.',
     provider: 'elevenlabs',
     provider_voice_id: 'o85TqPN3F4P7dWae2paA',
@@ -127,7 +127,7 @@ const DEFAULT_VOICES: VoiceProfile[] = [
     id: 'voice-noor',
     owner_id: LOCAL_OWNER_ID,
     code: 'noor',
-    display_name: 'Zara Noor',
+    display_name: 'Zoya Noor',
     description: 'Bright, cheerful morning companion with crisp bilingual diction.',
     provider: 'gemini',
     provider_voice_id: 'Kore',
@@ -145,7 +145,7 @@ const DEFAULT_VOICES: VoiceProfile[] = [
     id: 'voice-mehru',
     owner_id: LOCAL_OWNER_ID,
     code: 'mehru',
-    display_name: 'Zara Mehru',
+    display_name: 'Zoya Mehru',
     description: 'Deep, lyrical, classical Urdu poetic resonance.',
     provider: 'elevenlabs',
     provider_voice_id: '',
@@ -163,7 +163,7 @@ const DEFAULT_VOICES: VoiceProfile[] = [
     id: 'voice-simran',
     owner_id: LOCAL_OWNER_ID,
     code: 'simran',
-    display_name: 'Zara Simran',
+    display_name: 'Zoya Simran',
     description: 'Modern bilingual Urdu-English conversational rhythm.',
     provider: 'gemini',
     provider_voice_id: 'Leda',
@@ -585,7 +585,7 @@ export function ZaraProvider({ children }: { children: React.ReactNode }) {
           showToast(`Reminder: ${rem.title}`, 'info');
           if (typeof Notification !== 'undefined' && Notification.permission === 'granted') {
             try {
-              new Notification('Zara Reminder', { body: rem.title });
+              new Notification('Zoya Reminder', { body: rem.title });
             } catch {
               // ignore blocked notification
             }
@@ -1122,7 +1122,7 @@ export function ZaraProvider({ children }: { children: React.ReactNode }) {
         if (inserted.status === 'awaiting_confirmation') {
           openConfirmModal({
             title: 'Confirm Laptop Command',
-            description: `Zara wants to run "${inserted.command_type}". Approve to send to Local Agent.`,
+            description: `Zoya wants to run "${inserted.command_type}". Approve to send to Local Agent.`,
             method: inserted.confirmation_method === 'none' ? 'manual' : inserted.confirmation_method,
             riskLevel: inserted.risk_level,
             commandSummary: `${inserted.command_type}(${JSON.stringify(inserted.params)})`,
@@ -1163,7 +1163,7 @@ export function ZaraProvider({ children }: { children: React.ReactNode }) {
         risk_level: classified.risk_level,
         detail:
           classified.blocked_reason ??
-          (deviceOnline ? 'Queued for agent' : 'Laptop offline — queued locally until Zara Agent connects.'),
+          (deviceOnline ? 'Queued for agent' : 'Laptop offline — queued locally until Zoya Agent connects.'),
       });
 
       if (classified.status === 'blocked') {
@@ -1192,7 +1192,7 @@ export function ZaraProvider({ children }: { children: React.ReactNode }) {
         showToast(
           deviceOnline
             ? `Queued: ${classified.display_action}`
-            : `Laptop offline — ${classified.display_action} requires Zara Local Agent.`,
+            : `Laptop offline — ${classified.display_action} requires Zoya Local Agent.`,
           deviceOnline ? 'success' : 'warning'
         );
       }
