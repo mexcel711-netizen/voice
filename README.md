@@ -1,6 +1,6 @@
-# Zara — Personal AI Voice Assistant
+# Zoya — Personal AI Voice Assistant
 
-Single-owner bilingual (**Urdu + Roman Urdu + English**) AI voice companion with a Cloudflare Workers AI chat fallback, optional Gemini/ElevenLabs TTS, Memory Vault, Emotion & Personality Studios, Reminders & Adhan Prayer Times (`adhan`), Safety Guardrails, and Supabase Realtime command dispatch for the Zara Local Agent.
+Single-owner bilingual (**Urdu + Roman Urdu + English**) AI voice companion with a Cloudflare Workers AI chat fallback, optional Gemini/ElevenLabs TTS, Memory Vault, Emotion & Personality Studios, Reminders & Adhan Prayer Times (`adhan`), Safety Guardrails, and Supabase Realtime command dispatch for the Zoya Local Agent.
 
 ## Local Development
 
@@ -37,7 +37,7 @@ The app defaults to the connected ElevenLabs Reva Urdu companion voice (voice ID
 
 ## YouTube search
 
-Set `YOUTUBE_API_KEY` as an encrypted Cloudflare Pages secret to enable authenticated YouTube Data API v3 video search through `/api/youtube-search`. The key stays on the server. The app also has a no-key fallback: with the Zara Chrome extension installed, a voice YouTube request opens a YouTube results page in Chrome. YouTube's default quota and search limits apply; check the Google Cloud Console quota page before using it heavily.
+Set `YOUTUBE_API_KEY` as an encrypted Cloudflare Pages secret to enable authenticated YouTube Data API v3 video search through `/api/youtube-search`. The key stays on the server. The app also has a no-key fallback: with the Zoya Chrome extension installed, a voice YouTube request opens a YouTube results page in Chrome. YouTube's default quota and search limits apply; check the Google Cloud Console quota page before using it heavily.
 
 ## Chrome browser control
 
