@@ -81,7 +81,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <ZaraOrbLogo size="sm" />
             <div className="flex flex-col">
               <span className="font-headline-sm text-headline-sm text-primary tracking-tight font-bold">
-                {persona.assistant_name || 'Zara'}
+                {persona.assistant_name || 'Zoya'}
               </span>
               <span
                 className="font-urdu-body text-xs text-on-surface-variant leading-relaxed"
