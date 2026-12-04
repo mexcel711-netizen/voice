@@ -263,6 +263,7 @@ export class ZaraLiveAdapter implements LiveVoiceAdapter {
         })
       );
       const flatToolResults = toolResults.flat();
+      const failedToolResults = flatToolResults.filter((result) => !result.ok);
       let finalReply = reply;
       if (flatToolResults.length > 0) {
         try {
