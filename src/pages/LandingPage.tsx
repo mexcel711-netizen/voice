@@ -23,7 +23,7 @@ const FEATURES = [
     icon: 'laptop_mac',
     title: 'Guarded Laptop Control',
     urdu: 'لیپ ٹاپ کا محفوظ کنٹرول',
-    desc: 'Launch apps, adjust volume & brightness, inspect files, or run safe terminal actions via Zara Local Agent.',
+    desc: 'Launch apps, adjust volume & brightness, inspect files, or run safe terminal actions via Zoya Local Agent.',
     accent: 'text-secondary',
   },
   {
@@ -79,7 +79,7 @@ export default function LandingPage() {
             </div>
 
             <h1 className="font-display-lg text-display-lg-mobile md:text-display-lg max-w-4xl tracking-tight text-on-surface">
-              Meet Zara.{' '}
+              Meet Zoya.{' '}
               <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
                 Your voice.
               </span>{' '}
@@ -114,7 +114,7 @@ export default function LandingPage() {
                 className="w-full sm:w-auto px-8 py-3.5 rounded-full font-label-md text-label-md text-on-surface btn-primary-glow flex items-center justify-center gap-2"
               >
                 <span className="material-symbols-outlined text-[20px]">mic</span>
-                Talk to Zara
+                Talk to Zoya
               </Link>
               <a
                 href="#features"
@@ -152,14 +152,14 @@ export default function LandingPage() {
                 <span className="text-xs text-on-surface-variant mb-1">Boss (Owner)</span>
                 <div className="max-w-xl rounded-2xl rounded-tr-sm bg-secondary-container/35 border border-secondary/30 px-5 py-3.5">
                   <p className="text-body-md text-on-surface">
-                    “Zara, volume 30% kar do aur mujhe 5 baje chai ka reminder laga do.”
+                    “Zoya, volume 30% kar do aur mujhe 5 baje chai ka reminder laga do.”
                   </p>
                 </div>
               </div>
 
               <div className="flex flex-col items-start">
                 <div className="flex items-center gap-2 mb-1">
-                  <span className="text-xs font-semibold text-primary">Zara</span>
+                  <span className="text-xs font-semibold text-primary">Zoya</span>
                   <span className="px-2 py-0.5 rounded-full text-[11px] bg-primary/15 text-primary">
                     Caring & Playful
                   </span>
@@ -236,7 +236,7 @@ export default function LandingPage() {
               to={entryTarget}
               className="px-7 py-3.5 rounded-full btn-primary-glow font-label-md shrink-0 flex items-center gap-2"
             >
-              <span>{isUnlocked ? 'Go to Dashboard' : 'Unlock Zara Workspace'}</span>
+              <span>{isUnlocked ? 'Go to Dashboard' : 'Unlock Zoya Workspace'}</span>
               <span className="material-symbols-outlined text-[18px]">arrow_forward</span>
             </Link>
           </GlassCard>
