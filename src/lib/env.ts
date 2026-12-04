@@ -13,7 +13,7 @@ export function getClientEnv(): ClientEnv {
 
   const supabaseUrl = (metaEnv.VITE_SUPABASE_URL ?? '').trim();
   const supabaseAnonKey = (metaEnv.VITE_SUPABASE_ANON_KEY ?? '').trim();
-  const appName = (metaEnv.VITE_APP_NAME ?? 'Zara').trim() || 'Zara';
+  const appName = (metaEnv.VITE_APP_NAME ?? 'Zoya').trim() || 'Zoya';
 
   const supabaseConfigured =
     Boolean(supabaseUrl) &&
