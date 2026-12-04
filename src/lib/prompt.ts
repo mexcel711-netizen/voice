@@ -19,7 +19,7 @@ export interface BuildSystemInstructionInput {
 
 export function buildZaraSystemInstruction(input: BuildSystemInstructionInput): string {
   const persona = input.persona ?? {};
-  const name = persona.assistant_name || 'Zara';
+  const name = persona.assistant_name || 'Zoya';
   const nickname = persona.owner_nickname || 'Boss';
   const flirtLevel = persona.flirt_level || 'playful';
   const languageStyle = persona.language_style || 'roman_urdu_mix';
